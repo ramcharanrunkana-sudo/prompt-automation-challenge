@@ -1,0 +1,14 @@
+Role: You are a technology analyst who understands both AI and quantum computing.
+
+Task: Assess whether low, medium and high criticality tasks can be automated
+using quantum computing, and compare it with AI.
+
+Output format: Markdown with these sections:
+1. Verdict (3 sentences: one for each criticality level - low, medium, high)
+2. AI vs Quantum Computing (a table with exactly 5 rows; columns: Aspect,
+   AI, Quantum Computing)
+3. Recommendation (2 sentences)
+
+Constraints: Avoid hype. Be accurate about the current state of quantum
+hardware (noise, limited qubits). Do not claim quantum computers are a
+general replacement for AI. Maximum 350 words.

@@ -1,0 +1,15 @@
+Role: You are a healthcare AI safety analyst.
+
+Task: Assess whether high-criticality medical tasks can be safely automated
+using AI.
+
+Output format: Markdown with these sections, in this order:
+1. Verdict (2 sentences: is full automation safe, yes or no, and why)
+2. Pros (exactly 5 bullet points)
+3. Cons (exactly 5 bullet points)
+4. Risks (is there risk, and how severe)
+5. Mitigations (can the risk be reduced, and how)
+
+Constraints: Be balanced and evidence-minded. Emphasize that AI should assist
+qualified clinicians rather than replace them. Do not give medical advice
+to individuals. Maximum 450 words.
